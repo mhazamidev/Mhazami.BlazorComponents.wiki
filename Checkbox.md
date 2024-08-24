@@ -20,7 +20,7 @@ It receives a CSS class and you can decorate the component using this feature.
 `<Checkbox CssClass="my-style" />`
 ***
 
-## ### Events
+## **Events**
 ### **OnChecked :** 
 receives a void method with Boolean input. it will be called when the checkbox value is changed. 
 
