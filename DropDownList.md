@@ -59,5 +59,6 @@ Gets a IEnumerable<object>. It only works when the MultiSelect property is true.
 ### OnChangeAction:    
 Gets a method with a object as input. It will be called when an item is selected.    
 ### OnChangeMultiAction:    
-Gets a method with a IEnumerable<object> as input. It only works when the MultiSelect property is true.It will be called when an item is selected.    
+Gets a method with a IEnumerable<object> as input. It only works when the MultiSelect property is true.It will be called when an item is selected.   
+ 
 ![multi-laying](https://github.com/user-attachments/assets/e9f8ae98-e7bb-4527-a21f-2380094f7362)
